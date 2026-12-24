@@ -17,7 +17,7 @@ export function SiteHeader() {
       <div className="container-app">
       <div className="flex h-[72px] items-center justify-between gap-2 sm:gap-5">
         <Link href="/" className="flex shrink-0 items-center gap-3 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2" aria-label="Medicine Platform home">
-          <span className="grid size-10 place-items-center rounded-2xl bg-brand text-white shadow-soft"><HeartPulse size={21} strokeWidth={2.5} /></span>
+          <span className="grid size-10 place-items-center rounded-2xl bg-gradient-to-br from-brand to-sky text-white shadow-soft"><HeartPulse size={21} strokeWidth={2.5} /></span>
           <span className="hidden text-base font-bold tracking-tight text-ink sm:inline">Medicine Platform</span>
         </Link>
 

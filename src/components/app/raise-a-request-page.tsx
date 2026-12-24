@@ -11,6 +11,7 @@ import { saveProfileChangeRequest, type ProfileChange, type ProfileChangeRequest
 type RequestField = Exclude<ProfileChangeRequestField, "aadhaar" | "pan" | "drivingLicence">;
 type RequestFieldDefinition = { key: RequestField; label: string; inputType: string };
 const inputClass = "box-border h-[50px] w-full min-w-0 rounded-xl border border-line bg-white px-4 text-base text-ink outline-none transition placeholder:text-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/10 disabled:cursor-not-allowed disabled:border-slate-400 disabled:bg-slate-200 disabled:text-slate-700 disabled:opacity-100 disabled:shadow-inner";
+const requestedInputClass = "box-border h-[50px] w-full min-w-0 rounded-xl border border-line bg-white px-4 text-base text-ink outline-none transition placeholder:text-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/10";
 const labelClass = "mb-1 block text-sm font-semibold text-ink";
 const lockedLabelClass = "mb-1 block text-sm font-semibold text-slate-600";
 
@@ -158,9 +159,9 @@ export function RaiseARequestPage() {
         {error && <p className="mb-5 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800" role="alert">{error}</p>}
 
         <form className="space-y-5" onSubmit={handleSubmit}>
-          <div className="hidden grid-cols-2 gap-6 border-b border-line pb-2 text-xs font-bold uppercase tracking-wide text-slate-500 sm:grid">
-            <p>Current saved details</p>
-            <p>Requested new values</p>
+          <div className="hidden grid-cols-2 gap-6 border-b border-line pb-2 text-xs font-bold uppercase tracking-wide sm:grid">
+            <p className="rounded-lg bg-cloud px-3 py-2 text-slate-500">Current saved details</p>
+            <p className="rounded-lg bg-mint/60 px-3 py-2 text-brand">Requested new values</p>
           </div>
           {fieldGroups.map((group) => (
             <div className="grid gap-3 border-b border-line pb-5 last:border-0 last:pb-0 sm:grid-cols-2 sm:gap-6" key={group[0].key}>
@@ -179,7 +180,7 @@ export function RaiseARequestPage() {
                     <label className={labelClass} htmlFor={`requested-${key}`}>New {label}</label>
                     <input
                       autoComplete="off"
-                      className={inputClass}
+                      className={requestedInputClass}
                       id={`requested-${key}`}
                       onChange={(event) => {
                         setRequestedValues((current) => ({ ...current, [key]: event.target.value }));

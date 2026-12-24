@@ -19,7 +19,7 @@ export function ServiceCard({ children, className = "" }: Readonly<{ children: R
 
 export function BookingSteps({ labels, active }: { labels: string[]; active: number }) {
   return <ol aria-label="Booking progress" className="mb-8 grid grid-cols-3 gap-2 rounded-2xl border border-line bg-white p-3 sm:p-4">
-    {labels.map((label, index) => <li key={label} aria-current={index === active ? "step" : undefined} className={`flex min-w-0 items-center gap-2 rounded-xl px-2 py-2 text-xs font-bold sm:gap-3 sm:px-3 sm:text-sm ${index === active ? "bg-mint text-brand" : index < active ? "text-teal-700" : "text-slate-400"}`}><span className={`grid size-6 shrink-0 place-items-center rounded-full text-[11px] ${index <= active ? "bg-brand text-white" : "bg-slate-100 text-slate-400"}`}>{index < active ? "✓" : index + 1}</span><span className="truncate">{label}</span></li>)}
+    {labels.map((label, index) => <li key={label} aria-current={index === active ? "step" : undefined} className={`flex min-w-0 items-center gap-2 rounded-xl px-2 py-2 text-xs font-bold sm:gap-3 sm:px-3 sm:text-sm ${index === active ? "bg-skySoft text-sky" : index < active ? "text-gold" : "text-slate-400"}`}><span className={`grid size-6 shrink-0 place-items-center rounded-full text-[11px] ${index === active ? "bg-sky text-white" : index < active ? "bg-gold text-white" : "bg-slate-100 text-slate-400"}`}>{index < active ? "✓" : index + 1}</span><span className="truncate">{label}</span></li>)}
   </ol>;
 }
 

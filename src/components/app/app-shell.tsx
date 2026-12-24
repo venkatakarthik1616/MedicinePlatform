@@ -89,7 +89,7 @@ export function AppShell({ children }: Readonly<{ children: React.ReactNode }>) 
     <div className="min-h-screen bg-gradient-to-br from-cloud via-white to-skySoft/50 text-ink">
       <aside className="fixed inset-y-0 left-0 z-20 hidden w-64 flex-col border-r border-line bg-white lg:flex">
         <Link className="flex h-[76px] items-center gap-3 border-b border-line px-6" href="/app" aria-label="Medicine Platform overview">
-          <span className="grid size-10 place-items-center rounded-2xl bg-brand text-white"><HeartPulse size={21} strokeWidth={2.5} /></span>
+          <span className="grid size-10 place-items-center rounded-2xl bg-gradient-to-br from-brand to-sky text-white"><HeartPulse size={21} strokeWidth={2.5} /></span>
           <span className="text-base font-bold tracking-tight">Medicine Platform</span>
         </Link>
         <p className="px-6 pb-3 pt-7 text-[11px] font-bold uppercase tracking-[0.15em] text-slate-400">Care platform</p>
@@ -128,7 +128,7 @@ export function AppShell({ children }: Readonly<{ children: React.ReactNode }>) 
         <header className="sticky top-0 z-10 border-b border-line bg-white/95 backdrop-blur">
           <div className="flex h-[76px] items-center justify-between gap-4 px-5 sm:px-8">
             <Link className="flex items-center gap-2.5 lg:hidden" href="/app" aria-label="Medicine Platform overview">
-              <span className="grid size-9 place-items-center rounded-xl bg-brand text-white"><HeartPulse size={19} strokeWidth={2.5} /></span>
+              <span className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-brand to-sky text-white"><HeartPulse size={19} strokeWidth={2.5} /></span>
               <span className="text-sm font-bold tracking-tight">Medicine Platform</span>
             </Link>
             <p className="hidden text-sm font-medium text-slate-500 lg:block">{user.role === "employer" ? "Employer admin workspace" : "Care workspace"}</p>

@@ -101,7 +101,7 @@ export function ReviewPendingRequestsPage() {
       {requests.length === 0 ? (
         <section className="grid min-h-56 place-items-center rounded-3xl border border-dashed border-slate-300 bg-white px-6 py-10 text-center">
           <div>
-            <span className="mx-auto mb-3 grid size-12 place-items-center rounded-2xl bg-mint text-brand"><ClipboardList size={23} aria-hidden="true" /></span>
+            <span className="mx-auto mb-3 grid size-12 place-items-center rounded-2xl bg-skySoft text-sky"><ClipboardList size={23} aria-hidden="true" /></span>
             <h2 className="text-lg font-bold text-ink">No pending requests</h2>
             <p className="mt-1 text-sm text-slate-600">Patient profile change requests will appear here.</p>
           </div>
@@ -111,7 +111,7 @@ export function ReviewPendingRequestsPage() {
           <p className="text-sm font-semibold text-slate-600">{requests.length} pending request{requests.length === 1 ? "" : "s"}</p>
           {requests.map((request) => (
             <section className="rounded-3xl border border-line bg-white p-4 shadow-soft sm:p-5" key={request.id}>
-              <header className="mb-4 flex flex-wrap items-start justify-between gap-3 border-b border-line pb-4">
+              <header className="mb-4 flex flex-wrap items-start justify-between gap-3 border-b border-line bg-gradient-to-r from-mint/60 via-white to-violetSoft/50 pb-4">
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wide text-brand">Patient profile update</p>
                   <h2 className="mt-1 text-lg font-bold text-ink">{request.accountName || "Patient"}</h2>
@@ -133,8 +133,8 @@ export function ReviewPendingRequestsPage() {
                       <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 sm:hidden">Current value</p>
                       <p className="mt-1 break-words text-sm text-slate-700">{change.currentValue || "Not provided"}</p>
                     </div>
-                    <div className="rounded-xl border border-brand/20 bg-mint/50 px-3 py-2.5">
-                      <p className="text-[11px] font-semibold uppercase tracking-wide text-brand sm:hidden">Requested value</p>
+                    <div className="rounded-xl border border-violet/20 bg-violetSoft/70 px-3 py-2.5">
+                      <p className="text-[11px] font-semibold uppercase tracking-wide text-violet sm:hidden">Requested value</p>
                       <p className="mt-1 break-words text-sm font-semibold text-ink">{change.requestedValue}</p>
                     </div>
                   </div>

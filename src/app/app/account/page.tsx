@@ -46,16 +46,16 @@ export default function AccountPage() {
         <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">Review your profile details.</p>
       </div>
       <section className="overflow-hidden rounded-3xl border border-line bg-white shadow-soft">
-        <div className="flex items-center gap-4 border-b border-line bg-gradient-to-r from-mint to-white p-4 sm:p-5">
-          <span className="grid size-14 place-items-center rounded-2xl bg-brand text-lg font-bold text-white">{initials(user.name)}</span>
+        <div className="flex items-center gap-4 border-b border-line bg-gradient-to-r from-mint via-white to-violetSoft/60 p-4 sm:p-5">
+          <span className="grid size-14 place-items-center rounded-2xl bg-gradient-to-br from-brand to-sky text-lg font-bold text-white">{initials(user.name)}</span>
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-brand">Profile</p>
             <h2 className="mt-1 text-xl font-bold capitalize text-ink">{user.name}</h2>
             <p className="mt-1 text-sm text-slate-600">{user.phone || user.email || "Contact details unavailable"}</p>
           </div>
-          <span className="ml-auto hidden items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-brand sm:inline-flex"><ShieldCheck size={14} /> Signed in</span>
+          <span className="ml-auto hidden items-center gap-1.5 rounded-full bg-skySoft px-3 py-1.5 text-xs font-bold text-sky sm:inline-flex"><ShieldCheck size={14} /> Signed in</span>
         </div>
-        <dl className="grid gap-4 p-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] sm:p-5">
+        <dl className="grid gap-4 bg-gradient-to-br from-white via-white to-violetSoft/20 p-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] sm:p-5">
           <div>
             <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500">Name</dt>
             <dd className="mt-1 text-sm font-semibold capitalize text-ink">{user.name}</dd>
