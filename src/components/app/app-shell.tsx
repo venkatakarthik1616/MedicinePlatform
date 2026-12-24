@@ -86,7 +86,7 @@ export function AppShell({ children }: Readonly<{ children: React.ReactNode }>) 
     : [...applicationNavigation, raiseRequestNavigation];
 
   return (
-    <div className="min-h-screen bg-cloud text-ink">
+    <div className="min-h-screen bg-gradient-to-br from-cloud via-white to-skySoft/50 text-ink">
       <aside className="fixed inset-y-0 left-0 z-20 hidden w-64 flex-col border-r border-line bg-white lg:flex">
         <Link className="flex h-[76px] items-center gap-3 border-b border-line px-6" href="/app" aria-label="Medicine Platform overview">
           <span className="grid size-10 place-items-center rounded-2xl bg-brand text-white"><HeartPulse size={21} strokeWidth={2.5} /></span>

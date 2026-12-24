@@ -14,7 +14,7 @@ export function ServicePageHeading({ eyebrow, title, description }: { eyebrow: s
 }
 
 export function ServiceCard({ children, className = "" }: Readonly<{ children: React.ReactNode; className?: string }>) {
-  return <section className={`rounded-2xl border border-line bg-white p-5 shadow-soft sm:p-6 ${className}`}>{children}</section>;
+  return <section className={`rounded-2xl border border-line bg-white p-5 shadow-soft transition duration-200 hover:border-brand/20 hover:shadow-lift sm:p-6 ${className}`}>{children}</section>;
 }
 
 export function BookingSteps({ labels, active }: { labels: string[]; active: number }) {
